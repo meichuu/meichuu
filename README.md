@@ -12,5 +12,10 @@
 
 </details>
 
-UGHHH bye readme designing sucks!!
+<details>
+<summary>nominations </summary>
+  
+᠎᠎᠎᠎<sub>[ponytown-nominations](https://github.com/ponytown-nominations) , [THE-TEMPIST](https://github.com/THE-TEMPIST) , [pt-everypony](https://github.com/pt-everypony) , [marvelous-pt](https://github.com/marvelous-pt) , [juminotown](https://github.com/juminotown)</sub>
 
+</details>
+UGHHH bye readme designing sucks!!
