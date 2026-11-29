@@ -12,5 +12,5 @@
 
 </details>
 
-UGHHH bye
+UGHHH bye readme designing sucks!!
 
