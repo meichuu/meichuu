@@ -8,7 +8,7 @@
 - it's recommended for my friends to be around 12 - 17 years old, but younger/older can still interact.
 - i encourage cuddles & hugs specifically in pony town, especially to people in the same fandoms as me ! (except dw)
 - i am a yumeshipper, and also a fictkin. i'm a non-sharing fred weasley, luigi, minho, blot, ron from accounting, steven meeks, ominis gaunt and thomas sharpe yumeshipper. i'm ok with loki and bruce doubles, as long as they don't push the fact that they're also one.
-- i care a lot about my fictkins. those are of newt from maze runner, newt scamander from fantastic beasts, glisten from dw, sebastian sallow from hogwarts legacy, and loki from magnus chase and the gods of asgard. i was formerly a loki kin, but im pursuing my newtmaxxing journey. though, i still respond to the name loki. i dont encourage doubles to interact, but iwec if it's really needed.
+- i care a lot about my fictkins. those are of newt from maze runner, newt scamander from fantastic beasts, glisten from dw, sebastian sallow from hogwarts legacy, and loki from magnus chase and the gods of asgard. i was formerly a huge marvel loki kin, but im pursuing my newtmaxxing journey. though, i still respond to the name loki. i dont encourage doubles to interact, but iwec if it's really needed.
 
 </details>
 
