@@ -22,8 +22,7 @@
 <details>
 <summary>　</summary>
 
-<span style=“color;red;”>people i didn’t get to meet but wish i did. thank u so much aww <33 </span>
-$\color{#ff7db3}{i  go by tangsz or  jay!!  ི ·̩͙ ཀ    istp  9w8  }$
+$\color{#ff7db3}{people i didn’t get to meet but with i did. thank u so much awww <33 }$
 <img width="902" height="177" alt="image" src="https://github.com/user-attachments/assets/8ceb7ecd-38bc-4572-a837-f347765785b6" />
 <img width="951" height="237" alt="image" src="https://github.com/user-attachments/assets/70855bf8-87f7-4597-9191-902c992f9dfd" />
 
