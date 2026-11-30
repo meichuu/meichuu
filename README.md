@@ -20,3 +20,6 @@
 
 </details>
 UGHHH bye readme designing sucks!!
+
+<img width="1092" height="1920" alt="image" src="https://github.com/user-attachments/assets/963d9cab-249a-41cc-8282-d0d229a7cc37" />
+
