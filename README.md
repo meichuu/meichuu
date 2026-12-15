@@ -33,7 +33,6 @@ $\color{#ff7db3}{people  i  didn’t  get  to  meet  but  wish  i  did.  thank  
 <details>
 <summary> open to see my real bro </summary>
 <p align="center">
-
 [mag](https://github.com/daziibyte) and [me](https://github.com/meichuu)
 </p>
 <p align="center">
