@@ -16,7 +16,7 @@
 <details>
 <summary>nominations </summary>
   
-<sub>[ponytown-nominations](https://github.com/ponytown-nominations) , [THE-TEMPIST](https://github.com/THE-TEMPIST) , [pt-everypony](https://github.com/pt-everypony) , [marvelous-pt](https://github.com/marvelous-pt) , [juminotown](https://github.com/juminotown) , [pt-fandom](https://github.com/pt-fandom) , # [ponytown-collective](https://github.com/PonyTown-collective) (& as loki & [magnus!!](https://github.com/daziibyte) duo!!)</sub>
+<sub>[ponytown-nominations](https://github.com/ponytown-nominations) , [THE-TEMPIST](https://github.com/THE-TEMPIST) , [pt-everypony](https://github.com/pt-everypony) , [marvelous-pt](https://github.com/marvelous-pt) , [juminotown](https://github.com/juminotown) , [pt-fandom](https://github.com/pt-fandom) , # [ponytown-collective](https://github.com/PonyTown-collective) (+ as loki & [magnus](https://github.com/daziibyte) duo!!)# </sub>
 
 </details>
 
