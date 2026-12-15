@@ -30,6 +30,15 @@ $\color{#ff7db3}{people  i  didn’t  get  to  meet  but  wish  i  did.  thank  
 
 </details>
 
+<details>
+<summary> open to see my real bro </summary>
+<p align="center">
+
+[mag](https://github.com/daziibyte) and [me](https://github.com/meichuu)
+<img width="720" height="365" alt="image" src="https://github.com/user-attachments/assets/2fc13b3e-52e5-4b3c-b70f-8eefb86b1262" />
+
+
+</details>
 UGHHH bye readme designing sucks!!
 
 
