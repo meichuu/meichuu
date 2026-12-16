@@ -1,7 +1,7 @@
 [color my tree!!](https://colormytree.me/2026/01M7MZQEWX3QKTBN4MHY7GYT3Y) if u see me in a hp cosplay: no, i do not support rowling and her actions. thanks!
 <details>
 <summary> hi if ur looking for fictkin friends!!</summary>
-  hey hi hey if ure looking for a weasley family join my group!!! im fred and im looking for siblings and parents!! too!!
+  hey hi hey if ure looking for a weasley family join my group!!! im fred and im looking for (online) siblings and weasley parents!! too!!
   im also really interested in a group A kind of situation for the novel 'the maze runner' ,, as newt !!
   pls hmu if u like being in a fictkin group .-.
   i also take one-to-one fictkins, and couples ,, im sx/so anyway.
